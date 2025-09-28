@@ -1,0 +1,115 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./images/theatre.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #444;
+    letter-spacing: 4px;
+}
+
+#wrapper {
+    background-color: #529970;
+    max-width: 750px;
+    margin: 40px auto;
+    border-radius: 36px;
+    padding: 20px;
+    border: 13px solid #444;
+}
+
+#page-banner {
+    background-color: #0059ff;
+    padding: 10px 0;
+    border-radius: 35px;
+    text-align: center;
+    color: #fff;
+}
+
+#movie-list,
+#add-movie {
+    margin: 30px;
+}
+
+#movie-list ul {
+    list-style: none;
+}
+
+#movie-list ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #2f00ff;
+}
+
+#movie-list ul li:hover {
+    border-left: #717234 2px solid;
+    background: #f4f4f4;
+}
+
+.edit,
+.delete {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: cell;
+    font-size: 14px;
+    user-select: none;
+}
+        
+.edit {
+    background-color: #f0ad4e;
+    color: #fff;
+    margin-right: 10px; 
+    margin-left: auto;
+}
+
+.edit i {
+    pointer-events: none;
+}
+
+.edit:hover {
+    background-color: #ff00dd;
+}
+
+.delete {
+    background-color: #df5b3f;
+    color: #fff;
+    border: none;
+}
+
+.delete:hover {
+    background-color: maroon;
+}
+
+#add-movie {
+    width: 400px;
+    margin: 0 auto;
+}
+
+#add-movie input {
+    margin: 20px 0;
+    padding: 10px;
+    border: 5px solid #ccc;
+    width: 300px;
+    border-radius: 4px;
+}
+
+#add-movie button {
+    background: rgb(97, 129, 97);
+    color: #fff;
+    border: 90px;
+    padding: 10px 20px;
+    border-radius: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#add-movie button:hover {
+    background: darkgreen;
+}
